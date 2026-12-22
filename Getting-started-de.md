@@ -2,12 +2,14 @@
 
 [English](Getting-started)
 
-![Shop-Einstellungen im Überblick](https://github.com/deckerweb/tools-for-woocommerce/blob/main/docs/screenshots/matrix.png?raw=true)
+1. Das installierbare **tools-for-woocommerce.zip** unter [Releases](https://github.com/deckerweb/tools-for-woocommerce/releases) herunterladen.
+2. Unter **Plugins → Installieren → Plugin hochladen** hochladen und aktivieren.
+3. **WooCommerce → Tools for WooCommerce** öffnen. Ohne WooCommerce: **Einstellungen → Tools for WooCommerce**.
+4. Benötigte Module konfigurieren, verfügbare Vorschauen prüfen und anschließend bewusst aktivieren und speichern.
+5. Neue Shop-Abläufe vor dem Einsatz mit einer Testbestellung, Mailzustellung und dem verwendeten Builder-Checkout prüfen.
 
-1. PHP ab 8.3, WordPress ab 7.0 und WooCommerce ab 11.1.2 verwenden.
-2. Ein bisheriges Bereinigungs-Snippet oder die frühere Purify-WooCommerce-Testfassung deaktivieren.
-3. Das ZIP unter Plugins → Installieren → Plugin hochladen installieren und aktivieren.
-4. WooCommerce → Tools for WooCommerce öffnen. Ohne aktives WooCommerce liegt die Seite unter Einstellungen; die Shop-Funktionen pausieren, Einstellungen bleiben vorbereitbar.
-5. Einen passenden Ausgangspunkt anwenden und die einzelnen Schalter anschließend speichern.
+Alle Module gelten pro Website. Warenkorb-Hinweise ändern keine Preise, Rabatte oder Versandarten. Kostenlose Betriebsarten und Katalogmodus benötigen passende Produkte und WooCommerce-Konfiguration. Klassische Checkout-Felder und Beschriftungen können sich in Blocks oder Buildern unterscheiden.
 
-Beim manuellen Wechsel auf den neuen Pluginordner werden vorhandene alte Website-Einstellungen gelesen, solange noch keine neue Konfiguration gespeichert wurde. Es werden keine Produkte oder Bestellungen migriert. Alte und neue Implementierung nicht gleichzeitig betreiben.
+Kunden-/Kaufberichte verwenden native WooCommerce-Indizes und begrenzen große Abfragen; engere Filter können erforderlich sein. Der Google-Feed deckt physische einfache Produkte und Varianten ab, verwaltet keine Werbung und garantiert keine Merchant-Freigabe. Germanized-PDF-Aktionen benötigen Germanized Pro ab4.3.10 mit StoreaBill ab3.7.3 und die jeweilige native Dokumentfunktion.
+
+Ohne passende Abhängigkeiten pausiert die Wirkung; vorhandene Werte bleiben erhalten.

@@ -2,30 +2,31 @@
 
 [English](Changelog)
 
+### 1.1.0 — 2026-12-22
+
+* **Neu:** Warenkorb-Hinweise mit Bedingungen, Zeitplanung, Fortschritt, Mustervorschau und dynamischer Ausgabe in klassischem und Block-Warenkorb sowie Kasse.
+* **Neu:** Kundenübersicht mit Kontakt-/Adressdetails und direktem Produkt-/Kategoriefilter für Kaufmengen und passende Bestellungen.
+* **Neu:** Shop-Werkzeuge für Produktkäufer, gefilterte CSV-Exporte, druckbare Kaufberichte, Bestellprüfung und Shop-Zusammenfassung mit optionaler geplanter E-Mail.
+* **Neu:** Google-Produkt-XML mit Bücher-/allgemeinem Profil, Kennungsprüfung, vollständiger privater XML-Vorschau und bewusster öffentlicher Aktivierung.
+* **Neu:** Germanized-PDF-Design mit gemeinsamem Erscheinungsbild, geschützten Entwurfskopien und getrennten Vorlagen-/Designvorschauen.
+* **Neu:** Shop-Menüverwaltung, QuickNav-Direktzugriffe und Favoriten, visuelle Symbolauswahl und passende Einstellungsverweise.
+* **Neu:** Getrennte Optionen für WordPress.com-/Jetpack-Nutzerspalte, Werbung und neue Verbindungen.
+* **Verbessert:** E-Mail-Gestaltung, Muster-/Bestellvorschauen, Platzhalter, Versandchecks und unterstützte PDF-Einstellungslinks.
+* **Verbessert:** Einheitliche Modulansichten, kompakte Kundenfilter, geführte Einrichtung und klarere Beschriftungen für kostenlose Angebote und Kataloge.
+* **Behoben:** Überlappende Einleitungstexte unterstützter Germanized-Mails im TfWC-Design verhindert.
+* **Behoben:** Gastbestellungen werden zuverlässig in den Bestellkennzahlen der Kundenliste berücksichtigt.
+* **Behoben:** Die Mustervorschau markiert unveränderte Hinweis-Einstellungen nicht mehr als ungespeichert.
+* **Behoben:** Abgebrochene Speicheraktionen hinterlassen keine dauerhafte Einstellungssperre.
+* **Behoben:** Der Feed-Aufbau meldet Erfolg erst nach Speicherung und Prüfung des vollständigen Datenstands.
+* **Behoben:** E-Mail-Entwürfe und Veröffentlichung benötigen eine aktuelle Revision und verhindern veraltete Überschreibungen.
+* **Behoben:** Multisite-Kundendetails zeigen Bestelladressen dieses Shops; gemeinsame Kontoadressen sind hier schreibgeschützt.
+* **Behoben:** Kundenlisten ermitteln Bestellkennzahlen gebündelt und melden Datenbanklimits statt unvollständiger Ergebnisse.
+* **Behoben:** PDF-Designs prüfen alle Vorlagenteile gemeinsam und schützen unterbrochene Entwürfe.
+
 ### 1.0.0 — 2026-11-13
 
-- **Neu:** Shop-Einstellungsübersicht mit Direkteinstiegen sowie Prüfungen für Shop-Seiten und Versandzonen.
-- **Neu:** E-Mail-Designer mit neun Grundstilen, Dynamic Tags und Unterstützung für Germanized-Vorlagen.
-- **Verbessert:** Kaufbarkeits-, Gutschein- und Bestellstatusprüfung sowie aufgeteilte Admin-Navigation.
-- **Verbessert:** WooCommerce-Branding in den Entwurf übernehmen und Vorschauoptionen dauerhaft speichern.
-- **Behoben:** Schreibfehler und konkurrierende Speichervorgänge werden beim Speichern und Import abgefangen.
-- **Behoben:** Fehlende deutsche Beschriftungen in der Einstellungsübersicht ergänzt.
-
-### 0.3.0 — 2026-11-10
-- **Neu:** Katalogbetrieb mit optional ausgeblendeten Preisen, Erklärung und Kontaktlink.
-- **Neu:** Warenkorb-Regeln für genau einen Artikel, Mindest-/Höchstmengen, Produktwerte und Mengenschritte.
-- **Neu:** Optionale freiwillige Unterstützungshinweise für kostenlose physische Produkte und Downloads.
-- **Neu:** Export/Import der Einstellungen und wahlweises Löschen der Website-Einstellungen.
-- **Verbessert:** Umbenennung in Tools for WooCommerce mit neuem Pluginordner, neuer Textdomain und neuen Code-Präfixen; bisherige Einstellungen bleiben lesbar.
-- **Verbessert:** Gemeinsame Update- und Plugin-Library-Komponenten aktualisiert; benötigt PHP 8.3.
-- **Behoben:** Regulären Verkauf als Standard erhalten und Speicherbestätigung einmalig anzeigen.
-
-### 0.2.0 — 2026-10-06
-- **Neu:** Voreinstellungen Aufgeräumter Shop, Kostenlose Angebote und Individuell mit getrennten Versand- und Downloadvarianten.
-- **Verbessert:** Werbung, Admin-Einstiege, Namen, Icons und Bestellboxen separat steuern; alte Konfiguration erhalten.
-- **Verbessert:** Kostenlose Produkttypen, konfigurierte Downloads, Versand und Gebühren ungleich null prüfen.
-
-### 0.1.0 — 2026-10-06
-- **Neu:** Reversible WooCommerce-Bereinigung und geschützte kostenlose physische Bestellungen.
-- **Neu:** Website-Einstellungen, optionale klassische Checkout-Texte und gemeinsame deckerweb-Anbindungen.
-
+* **Neu:** E-Mail-Designer mit Grundstilen, Platzhaltern, Erscheinungsbild, Live-Vorschau und getrenntem Entwurf/Veröffentlichen.
+* **Neu:** Aufräumoptionen, kostenlose physische Angebote/Downloads, Katalogmodus und Warenkorb-/Bestellregeln.
+* **Neu:** Shop-Einstellungsübersicht mit direkten Links und praktischen Shop-Prüfungen.
+* **Neu:** JSON-Transfer für Einstellungen und Maildesign, optionale Unterstützungshinweise und gezielte Deinstallationsbereinigung.
+* **Verbessert:** Websitebezogene Konfiguration und Zusammenspiel mit unterstützten WooCommerce-Abläufen.

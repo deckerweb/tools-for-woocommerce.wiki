@@ -1,20 +1,22 @@
-![Tools for WooCommerce](https://github.com/deckerweb/tools-for-woocommerce/blob/main/docs/artwork/github-banner-de-1280x640.png?raw=true)
+# Tools for WooCommerce
 
-# Startseite
+![Tools for WooCommerce](https://raw.githubusercontent.com/deckerweb/tools-for-woocommerce/main/docs/artwork/github-banner-de-1280x640.png)
+
+**Mehr Klarheit im Shop-Alltag.**
+
+Praktische Werkzeuge für Shopbetreiber, Shopmanager und Site Builder, die WooCommerce übersichtlicher bedienen und unnötige Klickwege vermeiden möchten. Passende Module gezielt aktivieren: E-Mails, Kunden und Käufe, Hinweise, Berichte, Katalog/kostenlose Angebote und eine Google-Produktquelle.
 
 [English](Home)
 
-![E-Mail-Designer](https://github.com/deckerweb/tools-for-woocommerce/blob/main/docs/screenshots/designer.png?raw=true)
+Version 1.1.0 · WordPress 7.0+ · PHP 8.3+ · WooCommerce 11.1.2+
 
-Tools for WooCommerce ergänzt WooCommerce um eine ruhigere Arbeitsoberfläche und klar einstellbare Shop-Funktionen. Regulärer Verkauf, kostenlose Angebote, Präsentationskatalog und Bestellgrenzen lassen sich passend zum jeweiligen Shop konfigurieren.
+Erfolgreich mit WordPress 7.2 getestet.
 
-Version 1.0.0 · WordPress ab 7.0 · PHP ab 8.3 · WooCommerce ab 11.1.2
+## Einstieg
 
-- WooCommerce-Menüs aufräumen und auf Wunsch Shop-Alltag und Verwaltung trennen.
-- WooCommerce-Standardmails mit Grundstilen, Dynamic Tags, Live-Vorschau und Testversand gestalten.
-- Kostenlosen Materialversand oder kostenlose Downloads einrichten und optional auf freiwillige Unterstützung hinweisen.
-- Produkte als Katalog mit direktem Kontaktweg präsentieren.
-- Warenkorb und Bestellung auf genau ein Stück oder eigene Mengen- und Wertgrenzen beschränken.
-- Einstellungen und E-Mail-Designs gemeinsam oder getrennt zwischen TfWC-Installationen übertragen.
-
-[Getting started / Erste Schritte](Getting-started-de) · [User guide / Anleitung](User-guide-de) · [FAQ](FAQ-de)
+- [Erste Schritte](Getting-started-de)
+- [Anleitung](User-guide-de)
+- [Screenshot-Galerie](Screenshots-de)
+- [Fragen nach Themen](FAQ-de)
+- [Änderungsverlauf](Changelog-de)
+- [Hilfe und Sicherheit](Help-security-de)

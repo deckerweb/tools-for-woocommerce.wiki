@@ -1,13 +1,15 @@
-# Getting-started
+# Getting started
 
 [Deutsch](Getting-started-de)
 
-![Shop settings overview](https://github.com/deckerweb/tools-for-woocommerce/blob/main/docs/screenshots/matrix.png?raw=true)
+1. Download the installable **tools-for-woocommerce.zip** from [Releases](https://github.com/deckerweb/tools-for-woocommerce/releases).
+2. Upload it under **Plugins → Add New → Upload Plugin** and activate it.
+3. Open **WooCommerce → Tools for WooCommerce**. Without WooCommerce, use **Settings → Tools for WooCommerce**.
+4. Configure the required modules, preview where available, then enable and save deliberately.
+5. Check a staging order, mail delivery and any builder-specific checkout before using new shop behavior.
 
-1. Use PHP 8.3+, WordPress 7.0+ and WooCommerce 11.1.2+.
-2. Deactivate a previous cleanup snippet or the earlier Purify WooCommerce test build.
-3. Upload the ZIP through Plugins → Add New → Upload Plugin and activate it.
-4. Open WooCommerce → Tools for WooCommerce. Without active WooCommerce, find it under Settings; store features pause while configuration remains available.
-5. Apply a suitable starting point, then save individual adjustments.
+All modules apply per website. Cart notices do not change prices, discounts or shipping methods. Free-offer and catalog modes need suitable products and WooCommerce configuration. Classic checkout fields and captions can differ in Blocks or builders.
 
-When manually switching to the new plugin folder, previous website settings are read until a new configuration is saved. Products and orders are not migrated. Do not run the old and new implementations together.
+Customer/purchase reports use native WooCommerce indexes and bound large queries; narrower filters may be needed. The Google source covers physical simple products and variations, manages no ads and does not guarantee Merchant approval. Germanized PDF actions require Germanized Pro4.3.10+ with StoreaBill3.7.3+ and the relevant native document feature.
+
+Without compatible dependencies, dependent effects pause and saved values remain available.
